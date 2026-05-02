@@ -1,0 +1,702 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>bloom's Friseure — Editorial Beauty · Wiesbaden · Mainz</title>
+<meta name="description" content="bloom's Friseure — Editorial Beauty Salon in Wiesbaden, Mainz, Heidelberg, Karlsruhe & Mannheim. Cut, Color, Care & Bridal." />
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" as="image" href="assets/hero.webp" fetchpriority="high" />
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Inter:wght@300;400;500;600&family=Italiana&display=swap" onload="this.rel='stylesheet'" />
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Inter:wght@300;400;500;600&family=Italiana&display=swap" /></noscript>
+
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+button{font:inherit;border:none;background:none;cursor:pointer;color:inherit}
+
+:root{
+  --bg-deep:#1F1813;
+  --bg:#F4ECDF;
+  --bg-raised:#EFE6D6;
+  --bg-elevated:#E9DDC8;
+  --cream:#F8F1E5;
+  --ivory:#FBF6EC;
+  --rose:#E9CFC4;
+  --blush:#D7BFAC;
+  --accent:#B87E58;
+  --accent-light:#D3B59A;
+  --accent-dark:#7A4A2E;
+  --espresso:#2A1F1A;
+  --muted:#9C9082;
+  --sage:#9AA590;
+  --line:rgba(184,126,88,.22);
+  --line-soft:rgba(42,31,26,.10);
+  --shadow-lg:0 40px 80px -30px rgba(42,31,26,.18);
+  --shadow-card:0 20px 50px -25px rgba(42,31,26,.20);
+}
+
+body{
+  font-family:'Inter',sans-serif;
+  background:var(--bg);
+  color:var(--espresso);
+  font-weight:300;
+  line-height:1.7;
+  letter-spacing:.01em;
+  overflow-x:hidden;
+}
+
+.serif{font-family:'Cormorant Garamond',serif;font-weight:400;letter-spacing:.01em}
+.display{font-family:'Italiana',serif;letter-spacing:.08em}
+.italic{font-style:italic}
+.overline{
+  font-family:'Inter',sans-serif;font-size:11px;letter-spacing:.34em;
+  text-transform:uppercase;color:var(--accent);font-weight:500;
+}
+h1,h2,h3,h4{font-family:'Cormorant Garamond',serif;font-weight:400;color:var(--espresso);line-height:1.08}
+p{color:var(--espresso);opacity:.78}
+
+.container{width:min(1320px,92vw);margin:0 auto}
+section{padding:140px 0;position:relative}
+@media (max-width:768px){section{padding:90px 0}}
+
+.bronze-line{
+  display:inline-flex;align-items:center;gap:14px;
+  color:var(--accent);font-size:11px;letter-spacing:.4em;text-transform:uppercase
+}
+.bronze-line::before,.bronze-line::after{
+  content:"";display:inline-block;width:60px;height:1px;
+  background:linear-gradient(90deg,transparent,var(--accent),transparent)
+}
+
+/* ============ TOPBAR ============ */
+.topbar{
+  background:linear-gradient(90deg,var(--espresso),#3a2a23,var(--espresso));
+  font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--cream);
+}
+.topbar .inner{display:flex;justify-content:space-between;align-items:center;padding:10px 0;gap:24px}
+.topbar a{color:var(--cream);transition:color .3s}
+.topbar a:hover{color:var(--accent-light)}
+.topbar .right{display:flex;gap:22px}
+@media (max-width:768px){.topbar .hide-mobile{display:none}}
+
+/* ============ HEADER ============ */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(244,236,223,.78);
+  backdrop-filter:blur(10px);
+  -webkit-backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;padding:22px 0;gap:30px}
+.logo{font-family:'Italiana',serif;font-size:30px;letter-spacing:.18em;text-align:center;color:var(--espresso)}
+.logo .apos{color:var(--accent);font-style:italic;font-family:'Cormorant Garamond',serif;font-size:34px;font-weight:500}
+.nav{display:flex;align-items:center;gap:32px}
+.nav.left{justify-content:flex-end}
+.nav a{font-size:12px;letter-spacing:.28em;text-transform:uppercase;position:relative;padding:10px 0;transition:color .3s ease;color:var(--espresso);font-weight:400}
+.nav a::after{content:"";position:absolute;left:50%;bottom:4px;transform:translateX(-50%);width:0;height:1px;background:var(--accent);transition:width .4s ease}
+.nav a:hover::after{width:100%}
+.nav a:hover{color:var(--accent)}
+.icon-btn{
+  width:42px;height:42px;border-radius:50%;display:grid;place-items:center;
+  border:1px solid var(--line);background:var(--cream);transition:all .3s
+}
+.icon-btn:hover{background:var(--accent);color:var(--cream);border-color:var(--accent);transform:translateY(-2px)}
+.icon-btns{display:flex;gap:10px;justify-content:flex-end}
+@media (max-width:880px){.nav.left,.nav.right{display:none}.header-inner{grid-template-columns:1fr auto 1fr}.icon-btns{justify-content:flex-end}}
+
+/* ============ HERO ============ */
+.hero{
+  position:relative;height:88vh;min-height:680px;overflow:hidden;
+  background:var(--bg-elevated);
+}
+.hero__media{position:absolute;inset:0;overflow:hidden}
+.hero__media img,.hero__media picture{width:100%;height:100%;object-fit:cover;display:block;animation:kenburns 24s ease-in-out infinite alternate}
+@keyframes kenburns{0%{transform:scale(1.02) translate(0,0)}100%{transform:scale(1.10) translate(-1.2%,-1.2%)}}
+.hero::after{
+  content:"";position:absolute;inset:18px;border:1px solid rgba(255,255,255,.42);
+  pointer-events:none;z-index:5;
+}
+.hero__grain{
+  position:absolute;inset:0;pointer-events:none;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0.16 0 0 0 0 0.12 0 0 0 0 0.10 0 0 0 .82 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  mix-blend-mode:overlay;opacity:.10;z-index:3;
+}
+.hero__veil{
+  position:absolute;inset:0;pointer-events:none;z-index:2;
+  background:
+    linear-gradient(95deg, rgba(248,241,229,.42) 0%, rgba(248,241,229,.06) 35%, transparent 60%),
+    linear-gradient(180deg, rgba(244,236,223,0) 55%, rgba(42,31,26,.18) 100%);
+}
+.hero__wordmark{
+  position:absolute;inset:0;display:grid;place-items:center;z-index:4;
+  pointer-events:none;
+}
+.hero__wordmark .mark{
+  font-family:'Cormorant Garamond',serif;font-style:italic;font-weight:300;
+  font-size:clamp(80px,18vw,260px);
+  color:var(--cream);
+  letter-spacing:.02em;
+  line-height:.9;
+  text-shadow:0 4px 60px rgba(42,31,26,.18);
+  mix-blend-mode:soft-light;
+}
+.hero__wordmark .mark .apos{color:var(--accent-light);font-family:'Italiana',serif;font-style:normal;font-size:.7em}
+.hero__top{
+  position:absolute;top:30px;left:0;right:0;z-index:6;
+  display:flex;justify-content:space-between;align-items:center;
+  padding:0 50px;font-size:11px;letter-spacing:.34em;text-transform:uppercase;color:var(--cream);
+}
+.hero__top span{display:inline-flex;align-items:center;gap:10px}
+.hero__top span::before{content:"";width:24px;height:1px;background:var(--cream);opacity:.6;display:inline-block}
+.hero__bar{
+  position:absolute;left:0;right:0;bottom:30px;z-index:6;
+  display:flex;justify-content:space-between;align-items:flex-end;gap:40px;
+  padding:0 50px;color:var(--cream);
+}
+.hero__tags{display:flex;gap:14px;flex-wrap:wrap;font-size:11px;letter-spacing:.32em;text-transform:uppercase}
+.hero__tags span{padding:8px 16px;border:1px solid rgba(248,241,229,.35);border-radius:99px;background:rgba(248,241,229,.06);backdrop-filter:blur(4px)}
+.hero__cta{
+  display:inline-flex;align-items:center;gap:14px;
+  background:var(--cream);color:var(--espresso);
+  padding:18px 32px;border-radius:99px;
+  font-size:12px;letter-spacing:.3em;text-transform:uppercase;font-weight:500;
+  transition:all .4s cubic-bezier(.2,.8,.2,1);
+  box-shadow:0 20px 40px -20px rgba(42,31,26,.4);
+}
+.hero__cta:hover{background:var(--accent);color:var(--cream);transform:translateY(-3px)}
+.hero__cta::after{content:"→";font-size:16px;transition:transform .3s}
+.hero__cta:hover::after{transform:translateX(4px)}
+@media (max-width:768px){
+  .hero__top{padding:0 22px;font-size:10px;letter-spacing:.24em}
+  .hero__top span:last-child{display:none}
+  .hero__bar{padding:0 22px;flex-direction:column;align-items:flex-start;gap:18px}
+  .hero__cta{padding:14px 24px;font-size:11px}
+}
+
+/* ============ INTRO ============ */
+.intro{padding:160px 0 120px}
+.intro .grid{display:grid;grid-template-columns:1fr 1.4fr;gap:80px;align-items:start}
+.intro h2{font-size:clamp(44px,5.4vw,84px);font-weight:300;line-height:.98;margin-top:30px}
+.intro h2 span{display:block}
+.intro h2 .em{font-style:italic;color:var(--accent-dark)}
+.intro p{font-size:17px;max-width:540px;margin:32px 0 36px}
+.intro .text-cta{display:inline-flex;align-items:center;gap:12px;color:var(--espresso);font-size:12px;letter-spacing:.3em;text-transform:uppercase;border-bottom:1px solid var(--accent);padding-bottom:6px;font-weight:500;transition:color .3s}
+.intro .text-cta:hover{color:var(--accent)}
+.intro .text-cta::after{content:"→";transition:transform .3s}
+.intro .text-cta:hover::after{transform:translateX(4px)}
+@media (max-width:880px){.intro .grid{grid-template-columns:1fr;gap:30px}}
+
+/* ============ MARQUEE ============ */
+.marquee{
+  border-top:1px solid var(--line);border-bottom:1px solid var(--line);
+  background:var(--bg-raised);overflow:hidden;padding:32px 0;
+  font-family:'Italiana',serif;
+  font-size:42px;letter-spacing:.12em;color:var(--accent);text-transform:uppercase;
+}
+.marquee__inner{display:flex;gap:80px;white-space:nowrap;animation:marquee 36s linear infinite;width:max-content}
+.marquee__inner span{display:inline-flex;align-items:center;gap:80px}
+.marquee__inner span::after{content:"✦";color:var(--blush);font-size:24px}
+@keyframes marquee{0%{transform:translateX(0)}100%{transform:translateX(-50%)}}
+
+/* ============ RITUAL BOARD (Services) ============ */
+.rituals{background:var(--bg-raised)}
+.rituals .head{display:flex;justify-content:space-between;align-items:flex-end;gap:40px;margin-bottom:80px}
+.rituals h2{font-size:clamp(40px,5vw,72px);max-width:680px;font-weight:300;line-height:1}
+.rituals h2 .em{font-style:italic;color:var(--accent-dark)}
+.rituals .head p{max-width:340px;font-size:15px}
+.rituals .grid{display:grid;grid-template-columns:repeat(4,1fr);gap:30px}
+.ritual{background:var(--cream);border-radius:18px;overflow:hidden;transition:transform .6s cubic-bezier(.2,.8,.2,1),box-shadow .6s;box-shadow:var(--shadow-card);position:relative}
+.ritual:hover{transform:translateY(-8px);box-shadow:0 30px 60px -25px rgba(42,31,26,.28)}
+.ritual__num{position:absolute;top:20px;left:24px;z-index:2;font-family:'Italiana',serif;font-size:13px;letter-spacing:.3em;color:var(--accent)}
+.ritual__media{aspect-ratio:1/1;overflow:hidden;background:var(--bg-elevated)}
+.ritual__media img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s ease}
+.ritual:hover .ritual__media img{transform:scale(1.06)}
+.ritual__body{padding:30px 28px 36px}
+.ritual h3{font-size:30px;font-weight:400;margin-bottom:10px}
+.ritual p{font-size:14px;line-height:1.6;margin-bottom:18px;opacity:.72}
+.ritual .price{display:inline-flex;align-items:center;gap:8px;font-size:11px;letter-spacing:.3em;text-transform:uppercase;color:var(--accent);font-weight:500}
+.ritual .price::before{content:"";width:24px;height:1px;background:var(--accent)}
+@media (max-width:1080px){.rituals .grid{grid-template-columns:repeat(2,1fr)}.rituals .head{flex-direction:column;align-items:flex-start}}
+@media (max-width:560px){.rituals .grid{grid-template-columns:1fr}}
+
+/* ============ ATELIER ============ */
+.atelier{background:var(--bg);position:relative}
+.atelier .grid{display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:center}
+.atelier__media{position:relative}
+.atelier__media .frame{position:relative;border-radius:8px;overflow:hidden;aspect-ratio:3/4;background:var(--bg-elevated)}
+.atelier__media .frame img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s ease}
+.atelier__media .frame::after{content:"";position:absolute;inset:14px;border:1px solid rgba(248,241,229,.35);pointer-events:none}
+.atelier__media .badge{position:absolute;top:30px;right:-20px;background:var(--accent);color:var(--cream);padding:14px 20px;border-radius:99px;font-size:11px;letter-spacing:.32em;text-transform:uppercase;box-shadow:var(--shadow-lg)}
+.atelier h2{font-size:clamp(40px,5vw,72px);font-weight:300;line-height:1;margin-bottom:30px}
+.atelier h2 .em{font-style:italic;color:var(--accent-dark)}
+.atelier p{font-size:16px;margin-bottom:18px;max-width:520px}
+.atelier .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:50px;padding-top:40px;border-top:1px solid var(--line)}
+.stat .num{font-family:'Italiana',serif;font-size:40px;color:var(--accent);line-height:1;display:block;margin-bottom:8px}
+.stat .label{font-size:11px;letter-spacing:.28em;text-transform:uppercase;opacity:.7}
+@media (max-width:880px){.atelier .grid{grid-template-columns:1fr;gap:50px}.atelier .stats{grid-template-columns:repeat(3,1fr);gap:14px}.stat .num{font-size:30px}}
+
+/* ============ DETAIL GRID ============ */
+.detail{background:var(--bg-raised);position:relative}
+.detail .head{text-align:center;margin-bottom:70px}
+.detail h2{font-size:clamp(40px,5vw,72px);font-weight:300;line-height:1;margin:18px auto 14px;max-width:780px}
+.detail h2 .em{font-style:italic;color:var(--accent-dark)}
+.detail .grid{display:grid;grid-template-columns:repeat(12,1fr);grid-auto-rows:140px;gap:20px}
+.detail .cell{overflow:hidden;border-radius:10px;background:var(--bg-elevated);position:relative}
+.detail .cell img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s ease;filter:contrast(1.04) saturate(.96) sepia(.05)}
+.detail .cell:hover img{transform:scale(1.06)}
+.detail .cell::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 60%,rgba(42,31,26,.10) 100%)}
+.detail .c1{grid-column:span 5;grid-row:span 3}
+.detail .c2{grid-column:span 4;grid-row:span 2}
+.detail .c3{grid-column:span 3;grid-row:span 2}
+.detail .c4{grid-column:span 3;grid-row:span 2;display:grid;place-items:center;background:var(--cream);text-align:center;padding:30px}
+.detail .c4 .quote{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:22px;line-height:1.4;color:var(--espresso)}
+.detail .c4 .quote-cite{display:block;margin-top:14px;font-size:10px;letter-spacing:.3em;text-transform:uppercase;color:var(--accent)}
+.detail .c5{grid-column:span 4;grid-row:span 2}
+.detail .c6{grid-column:span 5;grid-row:span 2}
+@media (max-width:880px){
+  .detail .grid{grid-template-columns:repeat(6,1fr);grid-auto-rows:120px}
+  .detail .c1{grid-column:span 6;grid-row:span 2}
+  .detail .c2,.detail .c3,.detail .c4,.detail .c5,.detail .c6{grid-column:span 3;grid-row:span 2}
+}
+
+/* ============ STANDORTE ============ */
+.locations{background:var(--bg)}
+.locations .head{text-align:center;margin-bottom:70px}
+.locations h2{font-size:clamp(40px,5vw,72px);font-weight:300;line-height:1;margin:18px 0 14px}
+.locations h2 .em{font-style:italic;color:var(--accent-dark)}
+.locations .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:30px}
+.loc{background:var(--cream);border-radius:18px;padding:40px 36px;border:1px solid var(--line-soft);transition:transform .5s,box-shadow .5s,border-color .5s}
+.loc:hover{transform:translateY(-6px);box-shadow:var(--shadow-card);border-color:var(--line)}
+.loc .city{font-size:11px;letter-spacing:.34em;text-transform:uppercase;color:var(--accent);margin-bottom:14px}
+.loc h3{font-size:30px;font-weight:400;margin-bottom:18px;line-height:1.1}
+.loc address{font-style:normal;color:var(--espresso);opacity:.78;font-size:15px;line-height:1.7;margin-bottom:24px}
+.loc .phone{display:inline-flex;align-items:center;gap:10px;color:var(--espresso);font-size:14px;border-bottom:1px solid var(--line);padding-bottom:14px;margin-bottom:18px;width:100%}
+.loc .phone::before{content:"☏";color:var(--accent);font-size:16px}
+.loc .hours{display:grid;grid-template-columns:auto 1fr;gap:6px 18px;font-size:13px;color:var(--espresso);opacity:.78;margin-bottom:24px}
+.loc .hours dt{font-weight:500;color:var(--accent-dark);font-size:11px;letter-spacing:.2em;text-transform:uppercase}
+.loc .cta{display:inline-flex;align-items:center;gap:10px;color:var(--accent);font-size:11px;letter-spacing:.3em;text-transform:uppercase;font-weight:500;border-bottom:1px solid var(--accent);padding-bottom:4px;transition:gap .3s}
+.loc .cta:hover{gap:14px}
+@media (max-width:980px){.locations .grid{grid-template-columns:1fr}}
+
+/* ============ PARALLAX QUOTE ============ */
+.parallax-quote{
+  background-image:linear-gradient(rgba(42,31,26,.5),rgba(42,31,26,.5)), url('assets/detail-02.webp');
+  background-size:cover;background-position:center;background-attachment:fixed;
+  text-align:center;padding:200px 0;color:var(--cream);
+}
+.parallax-quote blockquote{font-family:'Cormorant Garamond',serif;font-style:italic;font-weight:300;font-size:clamp(28px,3.6vw,52px);line-height:1.2;max-width:880px;margin:0 auto;color:var(--cream)}
+.parallax-quote cite{display:block;margin-top:30px;font-style:normal;font-size:11px;letter-spacing:.34em;text-transform:uppercase;color:var(--accent-light)}
+@media (max-width:880px){.parallax-quote{background-attachment:scroll;padding:140px 0}}
+
+/* ============ KONTAKT ============ */
+.contact{background:var(--bg-raised);position:relative;overflow:hidden}
+.contact .grid{display:grid;grid-template-columns:1.2fr 1fr;gap:80px;align-items:center}
+.contact h2{font-size:clamp(46px,5.6vw,90px);font-weight:300;line-height:.98;margin-bottom:30px}
+.contact h2 .em{font-style:italic;color:var(--accent-dark)}
+.contact .big-cta{display:inline-flex;align-items:center;gap:18px;background:var(--espresso);color:var(--cream);padding:24px 40px;border-radius:99px;font-size:13px;letter-spacing:.3em;text-transform:uppercase;font-weight:500;transition:all .4s;margin-top:20px}
+.contact .big-cta:hover{background:var(--accent);transform:translateY(-3px)}
+.contact .big-cta::after{content:"→";font-size:18px;transition:transform .3s}
+.contact .big-cta:hover::after{transform:translateX(6px)}
+.contact .info{background:var(--cream);padding:40px;border-radius:18px;border:1px solid var(--line-soft)}
+.contact .info dl{display:grid;grid-template-columns:auto 1fr;gap:14px 24px}
+.contact .info dt{font-size:11px;letter-spacing:.3em;text-transform:uppercase;color:var(--accent);font-weight:500;align-self:start;padding-top:4px}
+.contact .info dd{font-size:15px;color:var(--espresso)}
+.contact .info dd a{border-bottom:1px solid var(--line);transition:color .3s,border-color .3s}
+.contact .info dd a:hover{color:var(--accent);border-color:var(--accent)}
+@media (max-width:880px){.contact .grid{grid-template-columns:1fr;gap:40px}}
+
+/* ============ FOOTER ============ */
+footer{background:var(--espresso);color:var(--cream);padding:90px 0 40px}
+footer .grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:60px;margin-bottom:60px}
+footer .brand{font-family:'Italiana',serif;font-size:38px;letter-spacing:.18em;color:var(--cream);margin-bottom:20px}
+footer .brand .apos{color:var(--accent-light);font-style:italic;font-family:'Cormorant Garamond',serif}
+footer p{color:rgba(248,241,229,.72);font-size:14px;line-height:1.7;max-width:380px}
+footer h4{color:var(--cream);font-size:16px;font-weight:500;margin-bottom:18px;letter-spacing:.05em}
+footer ul{list-style:none}
+footer li{margin-bottom:10px}
+footer a{font-size:13px;color:rgba(248,241,229,.72);transition:color .3s}
+footer a:hover{color:var(--accent-light)}
+footer .legal{border-top:1px solid rgba(248,241,229,.16);padding-top:30px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:20px;font-size:11px;letter-spacing:.24em;text-transform:uppercase;color:rgba(248,241,229,.5)}
+footer .legal a:hover{color:var(--accent-light)}
+@media (max-width:880px){footer .grid{grid-template-columns:1fr;gap:40px}footer .legal{flex-direction:column}}
+
+/* ============ REVEAL ============ */
+.reveal{opacity:0;transform:translateY(28px);transition:opacity 1s ease,transform 1s cubic-bezier(.2,.8,.2,1)}
+.reveal.in{opacity:1;transform:none}
+.stagger > *{opacity:0;transform:translateY(20px);transition:opacity .9s ease,transform .9s cubic-bezier(.2,.8,.2,1)}
+.stagger.in > *{opacity:1;transform:none}
+.stagger.in > *:nth-child(1){transition-delay:.05s}
+.stagger.in > *:nth-child(2){transition-delay:.15s}
+.stagger.in > *:nth-child(3){transition-delay:.25s}
+.stagger.in > *:nth-child(4){transition-delay:.35s}
+
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.001s !important;transition-duration:.001s !important}
+  .hero__media img{animation:none}
+}
+</style>
+</head>
+<body>
+
+<!-- TOPBAR -->
+<div class="topbar">
+  <div class="container inner">
+    <div class="left">Schwalbacher Str. 28 · 65183 Wiesbaden</div>
+    <div class="right">
+      <a href="tel:+4961134134977">+49 611 34 13 49 77</a>
+      <a class="hide-mobile" href="#standorte">8 Salons · Wiesbaden · Mainz · Heidelberg</a>
+    </div>
+  </div>
+</div>
+
+<!-- HEADER -->
+<header class="site-header">
+  <div class="container header-inner">
+    <nav class="nav left">
+      <a href="#rituals">Leistungen</a>
+      <a href="#atelier">Atelier</a>
+      <a href="#standorte">Salons</a>
+    </nav>
+    <a href="#" class="logo">bloom<span class="apos">'</span>s</a>
+    <div class="icon-btns">
+      <a class="icon-btn" href="https://instagram.com/bloomsfriseur" aria-label="Instagram">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>
+      </a>
+      <a class="icon-btn" href="tel:+4961134134977" aria-label="Anruf">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+      </a>
+      <a class="icon-btn" href="#kontakt" aria-label="Termin">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+      </a>
+    </div>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero" aria-label="bloom's Friseure">
+  <div class="hero__media">
+    <picture>
+      <source srcset="assets/hero.webp" type="image/webp">
+      <img src="assets/hero.jpg" alt="Editorial Beauty — bloom's Friseure" fetchpriority="high" />
+    </picture>
+  </div>
+  <div class="hero__veil"></div>
+  <div class="hero__grain"></div>
+  <div class="hero__top">
+    <span>Friseure · Akademie · Stylebook</span>
+    <span>Est. 1998</span>
+  </div>
+  <div class="hero__wordmark">
+    <div class="mark">bloom<span class="apos">'</span>s</div>
+  </div>
+  <div class="hero__bar">
+    <div class="hero__tags">
+      <span>Cut</span>
+      <span>Color</span>
+      <span>Care</span>
+      <span>Bridal</span>
+    </div>
+    <a href="#kontakt" class="hero__cta">Termin buchen</a>
+  </div>
+</section>
+
+<!-- INTRO -->
+<section class="intro">
+  <div class="container grid">
+    <div class="reveal">
+      <span class="overline">Editorial Beauty seit 1998</span>
+      <h2 class="serif">
+        <span>Wir lassen</span>
+        <span class="em italic">jeden Look</span>
+        <span>erblühen.</span>
+      </h2>
+    </div>
+    <div class="reveal">
+      <span class="bronze-line">Über bloom's</span>
+      <p style="margin-top:18px">
+        bloom's Friseure ist mehr als Salon. Acht Häuser zwischen Wiesbaden, Mainz, Heidelberg und Karlsruhe — getragen von Friseurinnen und Friseuren, die ihr Handwerk wie eine Sprache sprechen. Beratung, die wirklich zuhört. Schnitte, die deinem Gesicht folgen. Farbe, die mitwächst. Und eine Akademie, in der die nächste Generation reift.
+      </p>
+      <p>
+        Wir glauben: Schönheit beginnt mit Ruhe — und endet, wenn du dich im Spiegel wiedererkennst, nur ein bisschen lebendiger.
+      </p>
+      <a href="#atelier" class="text-cta">Unsere Geschichte</a>
+    </div>
+  </div>
+</section>
+
+<!-- MARQUEE -->
+<div class="marquee" aria-hidden="true">
+  <div class="marquee__inner">
+    <span>bloom · cut · color · care · bridal · stylebook · akademie · bloom · cut · color · care · bridal · stylebook · akademie ·</span>
+    <span>bloom · cut · color · care · bridal · stylebook · akademie · bloom · cut · color · care · bridal · stylebook · akademie ·</span>
+  </div>
+</div>
+
+<!-- RITUALS -->
+<section class="rituals" id="rituals">
+  <div class="container">
+    <div class="head reveal">
+      <h2 class="serif">
+        Vier <span class="em italic">Rituale,</span><br/>
+        ein Versprechen.
+      </h2>
+      <p>Jede Behandlung folgt einem klaren Bogen — Beratung, Vorbereitung, Schnitt oder Farbe, abschließende Pflege. Kein Eilgang. Nur Zeit für dein Haar.</p>
+    </div>
+    <div class="grid stagger">
+      <article class="ritual">
+        <div class="ritual__num">01 · Cut</div>
+        <div class="ritual__media"><img src="assets/ritual-cut.webp" alt="Cut Ritual" loading="lazy"/></div>
+        <div class="ritual__body">
+          <h3 class="serif">Cut <span class="italic">Ritual</span></h3>
+          <p>Schnitt mit Beratung, Wäsche & Styling. Auf jede Haartextur abgestimmt — vom Bob bis zum Layered Long Cut.</p>
+          <span class="price">ab 48 €</span>
+        </div>
+      </article>
+      <article class="ritual">
+        <div class="ritual__num">02 · Color</div>
+        <div class="ritual__media"><img src="assets/ritual-color.webp" alt="Color Ritual" loading="lazy"/></div>
+        <div class="ritual__body">
+          <h3 class="serif">Color <span class="italic">Ritual</span></h3>
+          <p>Balayage, Highlights, Foliensträhnen oder volle Färbung — mit pflegenden Treatments vor und nach der Farbe.</p>
+          <span class="price">ab 95 €</span>
+        </div>
+      </article>
+      <article class="ritual">
+        <div class="ritual__num">03 · Care</div>
+        <div class="ritual__media"><img src="assets/ritual-care.webp" alt="Care Ritual" loading="lazy"/></div>
+        <div class="ritual__body">
+          <h3 class="serif">Care <span class="italic">Ritual</span></h3>
+          <p>Kopfhaut-Massage, Tiefenpflege, Olaplex & Glanztreatments. Für Haar, das wieder spürbar lebt.</p>
+          <span class="price">ab 38 €</span>
+        </div>
+      </article>
+      <article class="ritual">
+        <div class="ritual__num">04 · Bridal</div>
+        <div class="ritual__media"><img src="assets/ritual-bridal.webp" alt="Bridal Ritual" loading="lazy"/></div>
+        <div class="ritual__body">
+          <h3 class="serif">Bridal <span class="italic">Ritual</span></h3>
+          <p>Probestyling, Beratung, Hochsteckfrisur am großen Tag. Wir kommen auf Wunsch zu dir.</p>
+          <span class="price">auf Anfrage</span>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ATELIER -->
+<section class="atelier" id="atelier">
+  <div class="container grid">
+    <div class="atelier__media reveal">
+      <div class="frame"><img src="assets/about.webp" alt="bloom's Atelier" loading="lazy"/></div>
+      <div class="badge">Akademie · seit 2008</div>
+    </div>
+    <div class="reveal">
+      <span class="overline">Das Atelier</span>
+      <h2 class="serif" style="margin-top:18px">
+        Handwerk, das <span class="em italic">aufblüht.</span>
+      </h2>
+      <p>
+        Was 1998 in einem kleinen Mainzer Salon begann, ist heute ein Verbund aus acht Häusern — und einer eigenen Akademie. Wir bilden aus, weil wir glauben: gutes Handwerk wird nicht angeordnet, es wird weitergegeben.
+      </p>
+      <p>
+        Jedes bloom's-Team arbeitet nach demselben Bogen: hören, beraten, schneiden, pflegen, dich gehen lassen mit einem Gefühl, das den ganzen Tag bleibt.
+      </p>
+      <div class="stats">
+        <div class="stat"><span class="num">8</span><span class="label">Salons</span></div>
+        <div class="stat"><span class="num">28</span><span class="label">Jahre</span></div>
+        <div class="stat"><span class="num">120+</span><span class="label">Stylist:innen</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- DETAIL -->
+<section class="detail">
+  <div class="container">
+    <div class="head reveal">
+      <span class="bronze-line">Eindrücke</span>
+      <h2 class="serif">Looks aus dem <span class="em italic">Atelier.</span></h2>
+    </div>
+    <div class="grid">
+      <div class="cell c1"><img src="assets/detail-01.webp" alt="Looks 01" loading="lazy"/></div>
+      <div class="cell c2"><img src="assets/ritual-cut.webp" alt="Looks 02" loading="lazy"/></div>
+      <div class="cell c3"><img src="assets/ritual-care.webp" alt="Looks 03" loading="lazy"/></div>
+      <div class="cell c4">
+        <div>
+          <p class="quote">„Die Beratung war sehr ausführlich, die Umsetzung professionell."</p>
+          <span class="quote-cite">— Kundin · Wiesbaden</span>
+        </div>
+      </div>
+      <div class="cell c5"><img src="assets/ritual-color.webp" alt="Looks 05" loading="lazy"/></div>
+      <div class="cell c6"><img src="assets/detail-02.webp" alt="Looks 06" loading="lazy"/></div>
+    </div>
+  </div>
+</section>
+
+<!-- STANDORTE -->
+<section class="locations" id="standorte">
+  <div class="container">
+    <div class="head reveal">
+      <span class="bronze-line">Acht Salons</span>
+      <h2 class="serif">Da, wo dein <span class="em italic">Tag beginnt.</span></h2>
+      <p style="max-width:540px;margin:18px auto 0">Eine Auswahl unserer Häuser. Alle Standorte zentral gelegen — mit eigenem Team und denselben Standards.</p>
+    </div>
+    <div class="grid stagger">
+      <article class="loc">
+        <div class="city">Wiesbaden</div>
+        <h3 class="serif">Schwalbacher Str.</h3>
+        <address>
+          Schwalbacher Str. 28<br/>
+          65183 Wiesbaden
+        </address>
+        <a class="phone" href="tel:+4961134134977">+49 611 34 13 49 77</a>
+        <dl class="hours">
+          <dt>Mo–Fr</dt><dd>09:00 – 19:00</dd>
+          <dt>Sa</dt><dd>09:00 – 18:00</dd>
+          <dt>So</dt><dd>geschlossen</dd>
+        </dl>
+        <a class="cta" href="https://www.google.com/maps/search/bloom's+Friseur+Schwalbacher+Wiesbaden" target="_blank">Route &nbsp;→</a>
+      </article>
+      <article class="loc">
+        <div class="city">Mainz</div>
+        <h3 class="serif">Bahnhofstraße</h3>
+        <address>
+          Bahnhofstr. 2a<br/>
+          55116 Mainz
+        </address>
+        <a class="phone" href="tel:+4961134134977">+49 611 34 13 49 77</a>
+        <dl class="hours">
+          <dt>Mo–Fr</dt><dd>09:00 – 19:00</dd>
+          <dt>Sa</dt><dd>09:00 – 18:00</dd>
+          <dt>So</dt><dd>geschlossen</dd>
+        </dl>
+        <a class="cta" href="https://www.google.com/maps/search/bloom's+Friseur+Bahnhofstr+Mainz" target="_blank">Route &nbsp;→</a>
+      </article>
+      <article class="loc">
+        <div class="city">Mainz · Höfchen</div>
+        <h3 class="serif">Schöfferstraße</h3>
+        <address>
+          Schöfferstr. 17<br/>
+          55116 Mainz
+        </address>
+        <a class="phone" href="tel:+4961134134977">+49 611 34 13 49 77</a>
+        <dl class="hours">
+          <dt>Mo–Fr</dt><dd>09:00 – 19:00</dd>
+          <dt>Sa</dt><dd>09:00 – 18:00</dd>
+          <dt>So</dt><dd>geschlossen</dd>
+        </dl>
+        <a class="cta" href="https://www.google.com/maps/search/bloom's+Friseur+Schöfferstr+Mainz" target="_blank">Route &nbsp;→</a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- PARALLAX QUOTE -->
+<section class="parallax-quote" aria-label="Statement">
+  <div class="container">
+    <blockquote>
+      „Schönheit beginnt mit Ruhe — und endet mit einem Blick in den Spiegel, der sich wie ein leiser Atemzug anfühlt."
+    </blockquote>
+    <cite>bloom's Philosophie</cite>
+  </div>
+</section>
+
+<!-- KONTAKT -->
+<section class="contact" id="kontakt">
+  <div class="container grid">
+    <div class="reveal">
+      <span class="overline">Termine & Kontakt</span>
+      <h2 class="serif">
+        Lass dein Haar<br/>
+        <span class="em italic">aufblühen.</span>
+      </h2>
+      <p style="max-width:480px;font-size:16px">Termine telefonisch, per E-Mail oder direkt im Salon. Kartenzahlung wird bevorzugt — aus Sicherheitsgründen ist Bargeld nicht möglich.</p>
+      <a href="tel:+4961134134977" class="big-cta">Jetzt anrufen</a>
+    </div>
+    <div class="info reveal">
+      <dl>
+        <dt>Telefon</dt><dd><a href="tel:+4961134134977">+49 611 34 13 49 77</a></dd>
+        <dt>E-Mail</dt><dd><a href="mailto:webmaster@bloom-s.de">webmaster@bloom-s.de</a></dd>
+        <dt>Instagram</dt><dd><a href="https://instagram.com/bloomsfriseur" target="_blank">@bloomsfriseur</a></dd>
+        <dt>Website</dt><dd><a href="https://bloom-s.de" target="_blank">bloom-s.de</a></dd>
+        <dt>Akademie</dt><dd>Aus- und Weiterbildung an allen Standorten</dd>
+        <dt>Zahlung</dt><dd>nur Karte (Sicherheit)</dd>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="container">
+    <div class="grid">
+      <div>
+        <div class="brand">bloom<span class="apos">'</span>s</div>
+        <p>Editorial Beauty seit 1998. Acht Salons im Rhein-Main-Neckar-Raum. Akademie · Stylebook · Cut · Color · Care · Bridal.</p>
+      </div>
+      <div>
+        <h4>Salons</h4>
+        <ul>
+          <li><a href="#standorte">Wiesbaden · Schwalbacher Str.</a></li>
+          <li><a href="#standorte">Wiesbaden · Langgasse</a></li>
+          <li><a href="#standorte">Mainz · Bahnhofstraße</a></li>
+          <li><a href="#standorte">Mainz · Schöfferstr.</a></li>
+          <li><a href="#standorte">Mainz · Steingasse</a></li>
+          <li><a href="#standorte">Heidelberg · Karlsruhe · Mannheim</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Kontakt</h4>
+        <ul>
+          <li><a href="tel:+4961134134977">+49 611 34 13 49 77</a></li>
+          <li><a href="mailto:webmaster@bloom-s.de">webmaster@bloom-s.de</a></li>
+          <li><a href="https://instagram.com/bloomsfriseur">Instagram · @bloomsfriseur</a></li>
+          <li><a href="https://bloom-s.de">bloom-s.de</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="legal">
+      <span>© 2026 bloom's Friseure</span>
+      <span>Editorial Site · gestaltet von <a href="https://flowstate-agentur.de">FlowState Agentur</a></span>
+    </div>
+  </div>
+</footer>
+
+<script>
+// Reveal on scroll
+(() => {
+  const els = document.querySelectorAll('.reveal, .stagger');
+  const io = new IntersectionObserver((entries) => {
+    for (const e of entries) {
+      if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
+    }
+  }, { rootMargin: '0px 0px -8% 0px' });
+  els.forEach(el => io.observe(el));
+  // Safety net: reveal any leftovers after a short timeout
+  setTimeout(() => { document.querySelectorAll('.reveal:not(.in), .stagger:not(.in)').forEach(el => el.classList.add('in')); }, 2500);
+})();
+
+// Magnetic CTAs (subtle)
+(() => {
+  if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  if (matchMedia('(pointer: coarse)').matches) return;
+  const targets = document.querySelectorAll('.hero__cta, .big-cta, .icon-btn');
+  for (const t of targets) {
+    t.addEventListener('mousemove', (e) => {
+      const r = t.getBoundingClientRect();
+      const dx = (e.clientX - (r.left + r.width/2)) * .15;
+      const dy = (e.clientY - (r.top + r.height/2)) * .15;
+      t.style.transform = `translate(${dx}px, ${dy}px)`;
+    });
+    t.addEventListener('mouseleave', () => { t.style.transform = ''; });
+  }
+})();
+</script>
+
+</body>
+</html>
